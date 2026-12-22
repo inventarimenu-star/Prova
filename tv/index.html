@@ -194,6 +194,7 @@
         var o = byId[c.offer_id], it = items[c.item_id];
         if (!o || !it || Number(c.qty) !== 1) return;
         if (it.available === false || it.is_active === false) return;
+        if (!(c.id in disc)) return;   // kusht pa asnjë shpërblim aktiv = artikull i hequr nga oferta
         var d = disc[c.id] || 0;
         o.items[norm(it.name)] = { old: it.price, now: it.price + d };
       });
