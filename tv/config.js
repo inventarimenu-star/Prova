@@ -22,7 +22,7 @@ window.TV_CONFIG = {
     { type: 'product', offer: 'Oferta e Mëngjesit', item: 'KAFE expres', label: 'Kafe ekspres', kicker: 'MËNGJESI',
       photo: 'media/espresso.jpg', layout: 'full', theme: 'gold' },
     { type: 'video', design: true, bg: 'media/bg-mengjesi.jpg', src: 'media/reel-mengjesi-oferta.mp4', offer: 'Oferta e Mëngjesit',   // reel 22.12 (del vetëm 07–11)
-      kicker: 'MËNGJESI · 07:00–11:00', title: 'Mëngjesi', priceItem: 'KAFE expres', priceText: 'Kafe ekspres {p} lekë',
+      kicker: 'MËNGJESI · 07:00–10:00', title: 'Mëngjesi', priceItem: 'KAFE expres', priceText: 'Kafe ekspres {p} lekë',
       footer: 'E 10-ta kafe *FALAS* kur porosit nga telefoni' },
 
     /* Sanduiç + pije falas (reel 22.12, del vetëm 13–16) */
