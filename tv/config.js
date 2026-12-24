@@ -2,8 +2,8 @@
    Këtu zgjedhim VETËM çfarë del në ekran dhe me çfarë emri. */
 window.TV_CONFIG = {
   db: {
-    url: 'https://tadarkvzsgdeplpssper.supabase.co',
-    key: 'sb_publishable_bSsfDmx619ewXmcDHdkvsg_Gl8oUeR6' // çelës publik (i njëjti që përdor menuja e klientit)
+    url: 'https://ommtgqrxxztvrwldeptz.supabase.co',
+    key: 'sb_publishable_XZG4QDCRH9XWXXta1my-yA_m_EiQs3O' // çelës publik (i njëjti që përdor menuja e klientit)
   },
   /* Fotot dhe videot merren nga GitHub (dosja tv/ e projektit). */
   mediaBase: 'https://raw.githubusercontent.com/inventarimenu-star/Prova/main/tv/',
