@@ -65,11 +65,18 @@ window.TV_CONFIG = {
 
   /* Ndeshjet: shfaqen vetëm ditën e shënuar (date = YYYY-MM-DD). */
   matches: {
-    date: '2026-12-24',   // PROVË 24.12 (Eraldi vs Reni)
+    date: '2026-10-25',
     offerLine: 'Heineken 200 lekë · shishe ose kriko',
     list: [
       // ['ORA', 'Shtëpia', 'Mysafiri', 'Kampionati']  (stemat merren vetë nga media/logos/)
-      ['20:00', 'Eraldi', 'Reni', 'Ndeshje prove']
+      ['12:30', 'Inter', 'Fiorentina', 'Serie A'],
+      ['15:00', 'Liverpool', 'Brighton', 'Premier League'],
+      ['15:00', 'Man United', 'Bournemouth', 'Premier League'],
+      ['17:15', 'Marseille', 'Le Havre', 'Ligue 1'],
+      ['17:30', 'Freiburg', 'Bayern', 'Bundesliga'],
+      ['18:00', 'Lecce', 'Juventus', 'Serie A'],
+      ['20:45', 'Udinese', 'Milan', 'Serie A'],
+      ['21:00', 'Barcelona', 'Real Madrid', 'La Liga']
     ]
   },
 
