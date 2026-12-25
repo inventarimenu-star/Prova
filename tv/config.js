@@ -58,7 +58,7 @@ window.TV_CONFIG = {
     { type: 'image', src: 'media/poster-besnikeria.jpg', active: true },
     { type: 'video', design: true, bg: 'media/bg-mengjesi.jpg', src: 'media/reel-besnikeria.mp4',   // reel 22.12
       kicker: 'KARTA E BESNIKËRISË', title: 'E 10-ta falas', footer: 'Porosit nga telefoni: skano *QR-në në tavolinë*' },              // poster CapCut i besnikërisë (QR i vërtetë)
-    { type: 'image', src: 'media/poster-kerkon-staf.jpg', active: true },             // poster CapCut: kërkon staf (fike me false kur gjen njeri)
+    { type: 'image', src: 'media/poster-kerkon-staf.jpg', active: false },            // poster CapCut: kërkon staf (fikur 25.12: stafi u plotësua)
     { type: 'notice', active: false, kicker: 'NJOFTIM', title: 'Kërkojmë kamarier/e', sub: 'Për turnin e parë (mëngjes)',
       pill: 'Aplikoni: 067 401 0030', note: 'Telefononi, shkruani në WhatsApp ose ejani në lokal' }
   ],
